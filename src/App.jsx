@@ -1,13 +1,7 @@
 import React from "react";
-import Navbar from "./components/navbar";
 
 function App() {
-  return (
-    <div>
-      <Navbar />
-      Salom
-    </div>
-  );
+  return <div>App</div>;
 }
 
 export default App;
